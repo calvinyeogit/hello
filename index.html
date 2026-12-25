@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calvin Yeo</title>
+  <meta name="description" content="Calvin Yeo. I study biomedical engineering at NUS and write about aging. My current work is on batch effects in proteomics.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --paper: #fefefc;
+      --ink: #202021;
+      --link: #153fc3;
+      --rule: #b7b7b2;
+      --quiet: #5d5d5a;
+    }
+
+    :root:has(#night:checked) {
+      color-scheme: dark;
+      --paper: #191a1e;
+      --ink: #f2f1ed;
+      --link: #9cbaff;
+      --rule: #62636a;
+      --quiet: #bcbcc3;
+    }
+
+    body {
+      margin: clamp(2rem, 9vh, 6rem) auto 3rem;
+      padding: 0 clamp(1.3rem, 5vw, 2.5rem);
+      max-width: 40rem;
+      color: var(--ink);
+      background: var(--paper);
+      font: 1.125rem/1.6 Georgia, "Times New Roman", serif;
+      text-wrap: pretty;
+    }
+
+    .masthead {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: .5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: .5em;
+      padding: .2rem 0 .75rem;
+      font-size: 1rem;
+      color: var(--quiet);
+    }
+    .channel, .credits, .volunteering { margin-top: .65em; }
+
+    h1, h2 { margin: 0; line-height: 1.2; letter-spacing: -.035em; }
+    h1 { font-size: clamp(2rem, 7vw, 2.75rem); }
+    h2 { font-size: 1.5rem; margin: 1.45em 0 .38em; }
+    h3 { font-size: 1em; margin: 1em 0 .15em; }
+    h2 + h3 { margin-top: 0; }
+    h3 small { display: inline-block; font-weight: normal; margin-left: .25em; }
+    p { margin: 0; }
+    .caption { color: var(--quiet); font-size: .94em; font-style: italic; }
+    .quote .caption { display: block; }
+    .quote + .quote { margin-top: .8em; }
+    header p { margin-top: 1.4em; }
+    .courses { margin-top: .8em; }
+    .courses li { margin-top: .15em; }
+    h3 small, .courses small { color: var(--quiet); white-space: nowrap; }
+    .courses li p { margin: .1em 0 .5em; font-size: .94em; }
+    ul, ol { padding-left: 1.2em; margin: .5em 0 0; }
+    ul { list-style-type: square; }
+    li { padding-left: .16em; margin-top: .33em; }
+    ul > li::marker { font-size: .8em; }
+    a { color: var(--link); text-decoration: underline; text-underline-offset: .14em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible, label:has(:focus-visible) { outline: 2px solid var(--link); outline-offset: 4px; }
+    details { margin-top: .45em; }
+    summary { cursor: pointer; width: fit-content; font-weight: bold; }
+    summary::marker { font-size: .82em; color: var(--quiet); }
+    summary:hover::marker { color: var(--ink); }
+
+    label { cursor: pointer; position: relative; }
+    #night { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
+    svg {
+      display: block;
+      width: clamp(4.5rem, 22vw, 6.25rem);
+      color: #294575;
+      --bell: #def5ff;
+      --rim: #82badf;
+      --threads: #557eb0;
+    }
+    #night:checked + svg {
+      color: #bcefff;
+      --bell: #25406b;
+      --rim: #4f85ba;
+      --threads: #79badc;
+    }
+    #night:checked + svg .eyes { stroke: #d8f8ff; }
+    label:hover .bubbles { transform: translateY(-1px); }
+
+    @media (max-width: 35rem) {
+      body { margin-top: 2.4rem; font-size: 1.0625rem; line-height: 1.53; }
+      h2 { font-size: 1.36rem; }
+      li { margin-top: .55em; }
+      nav { font-size: .94rem; gap: .4em; }
+    }
+    @media (max-width: 25rem) {
+      .masthead { display: grid; grid-template-columns: 1fr auto; align-items: center; row-gap: 0; }
+      .masthead > div { display: contents; }
+      nav { grid-column: 1 / -1; grid-row: 2; }
+      svg { width: 4rem; }
+    }
+    @media (max-width: 23rem) {
+      h3 small { display: block; margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <div>
+        <h1>Calvin Yeo</h1>
+        <nav aria-label="Profiles">
+          <a href="https://substack.com/@calvinyeo" target="_blank" rel="me noopener">Substack</a> ·
+          <a href="https://x.com/calvinyeoonx" target="_blank" rel="me noopener">X</a> ·
+          <a href="https://github.com/calvinyeogit" target="_blank" rel="me noopener">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/calvinyeojiahao/" target="_blank" rel="me noopener">LinkedIn</a>
+        </nav>
+      </div>
+      <label title="Turritopsis dohrnii — switch between light and dark">
+        <input id="night" type="checkbox" role="switch" aria-label="Dark mode">
+        <svg viewBox="0 0 50 46" aria-hidden="true" shape-rendering="crispEdges">
+          <!-- Turritopsis dohrnii -->
+          <g stroke="var(--threads)" fill="none">
+            <path d="M13.5 20v4h-2v2h-3v1h-3v2h-2v4h2v1h2m10-12v5h-2v3h-2v5h2v3h-1v2h-3m10-17v5h1v4h-2v3h-1v5h1m5-17v6h2v5h-1v4h-2v5m5-20v4h2v4h2v6h-1v3m5-19v4h2v2h3v2h2v4h-2v2h-2"/>
+            <path stroke="currentColor" d="M15.5 22v3h-1v3h-3v2h-2v4h1v3h-2v1h-2m13-15v6h-1v2h-2v4h1v5h-1v2h-2m9-19v4h1v5h-1v4h-1v2m5-15v4h2v3h1v5h-1v3h-1v4h1m4-20v5h2v2h2v4h-1v3h1v2h2m-4-16v3h2v2h3v2h1v3"/>
+          </g>
+          <path fill="currentColor" d="M21 2h8v1h3v1h2v2h2v2h1v3h1v4h1v6h-2v2h-4v1H17v-1h-4v-2h-2v-6h1v-4h1V8h1V6h2V4h2V3h3z"/>
+          <path fill="var(--rim)" d="M21 3h8v1h3v1h2v2h1v2h1v3h1v4h1v4h-3v1h-4v1H19v-1h-4v-1h-3v-4h1v-4h1V9h1V7h2V5h2V4h2z"/>
+          <path fill="var(--bell)" d="M21 4h8v1h2v1h2v2h1v3h1v3h1v4h-4v1H18v-1h-4v-4h1v-4h1V8h2V6h1V5h2z"/>
+          <path fill="var(--rim)" d="M22 6h2v1h-2v2h-2v3h-1v6h-1v-7h1V8h1V7h2zM27 6h2v1h1v2h1v2h1v7h-1v-6h-1V9h-1V8h-2zM24 4h2v7h-2z"/>
+          <path fill="#fff" d="M20 5h4v1h-4zM17 7h2v2h-2zM15 10h1v3h-1zM16 15h1v1h-1zM31 7h1v1h-1zM33 12h1v2h-1zM14 19h3v1h-3zM18 20h5v1h-5zM28 20h3v1h-3zM33 19h3v1h-3z"/>
+          <!-- Red stomach visible through the bell -->
+          <path fill="#bc334d" d="M23 7h4v1h1v1h1v3h-2v1h-1v1h-2v-1h-1v-1h-2V9h1V8h1z"/>
+          <path fill="#ff674c" d="M23 8h4v1h1v2h-2v1h-2v-1h-2V9h1z"/>
+          <path fill="#ffcd92" d="M23 9h2v1h-2z"/>
+          <!-- Eyes, cheeks and smile -->
+          <path class="eyes" fill="#121d38" stroke="var(--bell)" stroke-width="2" paint-order="stroke" d="M18 11h2v1h1v3h-1v1h-2v-1h-1v-3h1zM30 11h2v1h1v3h-1v1h-2v-1h-1v-3h1z"/>
+          <path fill="white" d="M18 12h2v2h-2zM30 12h2v2h-2z"/>
+          <path fill="#ff94a4" d="M16 16h3v1h-3zM31 16h3v1h-3z"/>
+          <path fill="currentColor" d="M23 15h1v1h2v-1h1v2h-1v1h-2v-1h-1z"/>
+          <g class="bubbles" fill="var(--threads)">
+            <path d="M6 10h2v1H6zM5 11h1v2H5zM8 11h1v2H8zM6 13h2v1H6zM10 5h1v2h-2V6h1zM42 16h2v2h-2zM44 9h1v1h-1z"/>
+          </g>
+        </svg>
+      </label>
+    </div>
+    <p>I want to help people live longer by slowing or reversing aging.</p>
+  </header>
+
+  <main>
+    <h2>Current work</h2>
+    <p>In <a href="https://medicine.nus.edu.sg/bch/faculty/jan-gruber/" target="_blank" rel="noopener">Jan Gruber’s lab</a> at NUS, I compared ways to correct for <em>batch effects</em> in proteomics. Kirill Denisov and Anastasiia Nefedova supervised my work.</p>
+    <p class="volunteering">I volunteer with the <a href="https://www.aic.sg/Age-Well/Silver-Generation-Office" target="_blank" rel="noopener">Silver Generation Office</a>.</p>
+
+    <h2>Previous work</h2>
+    <h3><a href="https://www.quantumtx.com/" target="_blank" rel="noopener">QuantumTX</a> <small>May–July 2026</small></h3>
+    <p>Was a Product Design and Development intern. Built MitoCharge Move Check for iPhone and the web. You can use it to see how active you were over the past week, check your mobility and spot risk factors for falls.</p>
+
+    <h3><a href="https://www.mbi.nus.edu.sg/pakorn-tony-kanchanawong/" target="_blank" rel="noopener">Pakorn Tony Kanchanawong Lab</a> <small>May–August 2025</small></h3>
+    <p>At NUS’s Mechanobiology Institute, I used images of a protein called zyxin to predict how hard cells pull on a surface and in which direction.</p>
+    <p class="credits">I rebuilt <a href="https://pubmed.ncbi.nlm.nih.gov/38194965/" target="_blank" rel="noopener">Schmitt et al.’s U-Net</a> in PyTorch and ran it on data from 31 cells. I worked with Edmund Thaddeus Lim under Dr&nbsp;Wang&nbsp;Wei’s supervision.</p>
+
+    <h3><a href="https://medicine.nus.edu.sg/bch/faculty/jan-gruber/" target="_blank" rel="noopener">Jan Gruber Lab</a> <small>February–August 2024</small></h3>
+    <p>I tested whether drugs, alone or in combination, could help worms and fruit flies live longer. I also counted their offspring and measured how well the flies could climb. Kamil Konrad Pabis was my direct supervisor.</p>
+
+    <h2>What I’m studying</h2>
+    <p>I study biomedical engineering at the National University of Singapore. I was an exchange student at the University of Southern California’s Viterbi School of Engineering.</p>
+
+    <div class="courses">
+      <details>
+        <summary>Favorite USC courses</summary>
+        <ul>
+          <li>Deep Learning with Biomedical Applications <small>(BME 315)</small></li>
+          <li>Stem Cells and Biomaterials for Tissue Engineering <small>(BME 410L)</small></li>
+          <li>Introduction to Computational Analysis of Biological Data <small>(QBIO 401)</small></li>
+          <li>Discrete Methods in Computer Science <small>(CSCI 170)</small></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Favorite NUS courses</summary>
+        <ul>
+          <li>Introduction to Machine Learning <small>(EE2211)</small>
+            <p>Associate Professors <a href="https://medicine.nus.edu.sg/researcher/a-prof-helen-zhou/" target="_blank" rel="noopener">Helen Zhou</a> and <a href="https://cde.nus.edu.sg/ece/staff/wang-xinchao/" target="_blank" rel="noopener">Xinchao Wang</a> were amazing at explaining even the trickiest ideas from the ground up.</p>
+          </li>
+          <li>Bioengineering Data Analysis <small>(BN2102)</small>
+            <p><a href="https://cde.nus.edu.sg/bme/staff/dr-corrias/" target="_blank" rel="noopener">Associate Professor Alberto Corrias</a>’s intuitive and thorough explanations made this course a joy to take.</p>
+          </li>
+          <li>Quantitative Physiology for Bioengineers <small>(BN2201)</small></li>
+          <li>Cell Biology <small>(LSM2233)</small></li>
+        </ul>
+      </details>
+    </div>
+
+    <h2>Writing</h2>
+    <p><a href="https://calvinyeo.substack.com/p/there-is-more-to-the-interstitial" target="_blank" rel="noopener">There Is More To The Interstitial Fluid Than Meets The Eye</a></p>
+    <p>Could tracking lactate after a sprint tell us how we’re aging?</p>
+    <p class="channel">I share what I think matters in longevity on <a href="https://t.me/cureaging" target="_blank" rel="noopener">my Telegram channel</a>.</p>
+
+    <h2>Things I find useful</h2>
+    <ul>
+      <li><a href="https://agingbiotech.info/" target="_blank" rel="noopener">Aging Biotech Info</a> — Karl Pfleger’s directory of longevity companies, clinical trials and jobs.</li>
+      <li><a href="https://www.youtube.com/watch?v=FuMPJQbLVEk" target="_blank" rel="noopener">How to Build a Virtual Cell in Python from Scratch</a> by&nbsp;Maciej&nbsp;Piernik</li>
+    </ul>
+
+    <h2>Bookmarks</h2>
+    <ul>
+      <li><a href="https://genomics.senescence.info/species/entry.php?species=Arctica_islandica" target="_blank" rel="noopener">AnAge</a> — A clam that lived for about 500&nbsp;years.</li>
+      <li><a href="https://pdb101.rcsb.org/motm/78" target="_blank" rel="noopener">Molecule of the Month</a> — How fireflies&nbsp;glow.</li>
+      <li><a href="https://ioling.org/problems/samples/" target="_blank" rel="noopener">Linguistics puzzles</a> — Try the one about country names in Georgian.</li>
+    </ul>
+
+    <h2>Takes, hot or cold</h2>
+    <p class="caption">Putting <a href="https://wist.info/cunningham-ward/44209/" target="_blank" rel="noopener">Cunningham’s Law</a> to the test.</p>
+    <ol>
+      <li>Freshman and sophomore courses open more doors for you than junior and senior courses do.</li>
+      <li>If a hackathon asks you to solve a problem, that’s a sign you shouldn’t work on it.</li>
+    </ol>
+
+    <h2>Quotes I like</h2>
+    <p class="quote">“The best time to plant a tree was twenty years ago. The next best time is today.”
+      <span class="caption">— Unknown</span>
+    </p>
+    <p class="quote">“Talking to a smart person will make you feel dumb. Talking to a very smart person will make you feel smart.”
+      <span class="caption">— u/AvocadoAlternative, 2020</span>
+    </p>
+
+    <h2>Movies and shows I like</h2>
+    <ul>
+      <li><cite>Tenet</cite></li>
+      <li><cite>Bad Times at the El Royale</cite></li>
+      <li><cite>The Haunting of Hill House</cite></li>
+      <li><cite>The Haunting of Bly Manor</cite></li>
+    </ul>
+  </main>
+
+</body>
+</html>
