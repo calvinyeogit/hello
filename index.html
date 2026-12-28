@@ -36,7 +36,7 @@
 
     .masthead {
       display: flex;
-      align-items: flex-end;
+      align-items: center;
       justify-content: space-between;
       gap: .5rem;
       border-bottom: 1px solid var(--rule);
@@ -45,15 +45,14 @@
       display: flex;
       align-items: center;
       gap: .5em;
-      padding: .2rem 0 .75rem;
+      padding: .5rem 0;
       font-size: 1rem;
       color: var(--quiet);
     }
     .channel, .credits, .volunteering { margin-top: .65em; }
 
-    h1, h2 { margin: 0; line-height: 1.2; letter-spacing: -.035em; }
-    h1 { font-size: clamp(2rem, 7vw, 2.75rem); }
-    h2 { font-size: 1.5rem; margin: 1.45em 0 .38em; }
+    h1 { margin: 1.4em 0 0; font: inherit; text-wrap: balance; }
+    h2 { font-size: 1.5rem; margin: 1.45em 0 .38em; line-height: 1.2; letter-spacing: -.035em; }
     #ideas { scroll-margin-top: 1.45em; text-wrap: balance; }
     h3 { font-size: 1em; margin: 1em 0 .15em; }
     h2 + h3 { margin-top: 0; }
@@ -62,7 +61,6 @@
     .caption { color: var(--quiet); font-size: .94em; font-style: italic; }
     .quote .caption { display: block; }
     .quote + .quote { margin-top: .8em; }
-    header p { margin-top: 1.4em; }
     .courses { margin-top: .8em; }
     .courses li { margin-top: .15em; }
     h3 small, .courses small { color: var(--quiet); white-space: nowrap; }
@@ -83,7 +81,7 @@
     #night { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: inherit; }
     svg {
       display: block;
-      width: clamp(4.5rem, 22vw, 6.25rem);
+      width: clamp(3.5rem, 17vw, 5rem);
       color: #294575;
       --bell: #def5ff;
       --rim: #82badf;
@@ -104,29 +102,24 @@
       li { margin-top: .55em; }
       nav { font-size: .94rem; gap: .4em; }
     }
-    @media (max-width: 25rem) {
-      .masthead { display: grid; grid-template-columns: 1fr auto; align-items: center; row-gap: 0; }
-      .masthead > div { display: contents; }
-      nav { grid-column: 1 / -1; grid-row: 2; }
-      svg { width: 4rem; }
-    }
     @media (max-width: 23rem) {
+      nav { font-size: .875rem; gap: .25em; }
       h3 small { display: block; margin-left: 0; }
+    }
+    @media (max-width: 20rem) {
+      .masthead { flex-wrap: wrap-reverse; }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="masthead">
-      <div>
-        <h1>Calvin Yeo</h1>
-        <nav aria-label="Profiles">
-          <a href="https://substack.com/@calvinyeo" target="_blank" rel="me noopener">Substack</a> ·
-          <a href="https://x.com/calvinyeoonx" target="_blank" rel="me noopener">X</a> ·
-          <a href="https://github.com/calvinyeogit" target="_blank" rel="me noopener">GitHub</a> ·
-          <a href="https://www.linkedin.com/in/calvinyeojiahao/" target="_blank" rel="me noopener">LinkedIn</a>
-        </nav>
-      </div>
+      <nav aria-label="Profiles">
+        <a href="https://substack.com/@calvinyeo" target="_blank" rel="me noopener">Substack</a> ·
+        <a href="https://x.com/calvinyeoonx" target="_blank" rel="me noopener">X</a> ·
+        <a href="https://github.com/calvinyeogit" target="_blank" rel="me noopener">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/calvinyeojiahao/" target="_blank" rel="me noopener">LinkedIn</a>
+      </nav>
       <label title="Turritopsis dohrnii — switch between light and dark">
         <input id="night" type="checkbox" role="switch" aria-label="Dark mode">
         <svg viewBox="0 0 50 46" aria-hidden="true" shape-rendering="crispEdges">
@@ -155,12 +148,13 @@
         </svg>
       </label>
     </div>
-    <p>I want to help people live longer by slowing or reversing aging.</p>
+    <h1>Hey there, I’m Calvin Yeo. I want to help people live longer by slowing or reversing aging.</h1>
   </header>
 
   <main>
-    <h2>Current work</h2>
-    <p>In <a href="https://medicine.nus.edu.sg/bch/faculty/jan-gruber/" target="_blank" rel="noopener">Jan Gruber’s lab</a> at NUS, I compared ways to correct for <em>batch effects</em> in proteomics. Kirill Denisov and Anastasiia Nefedova supervised my work. See how these Batch Effect Correction Algorithms (BECAs) work <a href="/begonebatcheffect/" aria-label="here, in my interactive guide to batch effect correction">here</a>.</p>
+    <h2>Some things I’m up to now</h2>
+    <p>In <a href="https://medicine.nus.edu.sg/bch/faculty/jan-gruber/" target="_blank" rel="noopener">Jan Gruber’s lab</a> at NUS, I compared ways to correct for <em>batch effects</em> in proteomics. I’m grateful to Kirill Denisov and Anastasiia Nefedova for supervising my work and to NUS for supporting it through a <a href="https://cde.nus.edu.sg/undergraduate/build-your-own-degree/enhancement-courses/undergraduate-research-experience-cde2605r-urex/" target="_blank" rel="noopener">REx research grant</a>. See how these Batch Effect Correction Algorithms (BECAs) work <a href="/begonebatcheffect/" aria-label="here, in my interactive guide to batch effect correction">here</a>.</p>
+    <p class="channel">Kamil Pabis and I run the <a href="https://t.me/cureaging" target="_blank" rel="noopener">Healthy Longevity Initiative</a> Telegram channel.</p>
     <p class="volunteering">I volunteer with the <a href="https://www.aic.sg/Age-Well/Silver-Generation-Office" target="_blank" rel="noopener">Silver Generation Office</a>.</p>
 
     <h2>Too important not to share</h2>
@@ -214,7 +208,6 @@
     <h2>Writing</h2>
     <p><a href="https://calvinyeo.substack.com/p/there-is-more-to-the-interstitial" target="_blank" rel="noopener">There Is More To The Interstitial Fluid Than Meets The Eye</a></p>
     <p>Could tracking lactate after a sprint tell us how we’re aging?</p>
-    <p class="channel">Kamil and I run the <a href="https://t.me/cureaging" target="_blank" rel="noopener">Healthy Longevity Initiative</a> Telegram channel.</p>
 
     <h2>Things I find useful</h2>
     <ul>
